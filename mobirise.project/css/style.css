@@ -1,0 +1,942 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  width: 100%;
+  height: 100%;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+a {
+  text-decoration: none;
+  color: white;
+}
+
+li {
+  list-style: none;
+  color: #000;
+}
+
+body {
+  font-family: "Open Sans", sans-serif;
+}
+
+.container {
+  width: 90%;
+  /* background-color: blueviolet;  for test*/
+}
+
+header {
+  width: 100%;
+  height: 100px;
+  display: flex;
+  justify-content: center;
+  position: absolute;
+  top: 0;
+  background-color: rgba(219, 219, 219, 0.1);
+  z-index: 8;
+}
+
+header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 100px;
+  padding: 16px 24px;
+}
+
+header .logo img {
+  width: 50px;
+  height: 50px;
+}
+
+.nav-links {
+  width: 600px;
+  display: flex;
+  padding: 15px;
+  justify-content: space-between;
+  font-size: 16px;
+}
+
+header .container .social-icons {
+  width: 120px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 18px;
+}
+
+.one,
+.two,
+.three,
+.four {
+  position: relative;
+}
+
+header .container .nav-links .one::before {
+  content: "01.";
+  top: 26%;
+  left: 36%;
+  font-size: 10px;
+  position: absolute;
+  color: #fff;
+}
+
+header .container .nav-links .two::before {
+  content: "02.";
+  top: 26%;
+  left: 34%;
+  font-size: 10px;
+  position: absolute;
+  color: #fff;
+}
+
+header .container .nav-links .three::before {
+  content: "03.";
+  top: 26%;
+  left: 40%;
+  font-size: 10px;
+  position: absolute;
+  color: #fff;
+}
+
+header .container .nav-links .four::before {
+  content: "04.";
+  top: 26%;
+  left: 15%;
+  font-size: 10px;
+  position: absolute;
+  color: #fff;
+}
+
+header .container .nav-links .nav-link {
+  /* border for  test  such as background-color */
+  /* border: 1px black solid; */
+  height: 90px;
+  width: 150px;
+  transition: all 0.2s;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+header .container .nav-links .nav-link:hover {
+  background-color: rgba(219, 219, 219, 0.1);
+}
+
+/* end header  */
+/* start content  */
+.section {
+  width: 100%;
+  min-height: 100vh;
+  background-color: black;
+  background-image: url("../images/background.jpg");
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-position: center;
+  background-size: cover;
+  position: relative;
+}
+
+/* .overlay {
+    } */
+
+.section::before {
+  content: "";
+  background-color: rgba(44, 36, 35, 0.7);
+  position: absolute;
+  height: 100vh;
+  width: 100%;
+  top: 0;
+  left: 0;
+  z-index: 1;
+}
+
+.section .container {
+  display: flex;
+  position: relative;
+  justify-content: center;
+  align-items: center;
+  z-index: 2;
+  gap: 20px;
+}
+
+.section .container .content {
+  width: 40%;
+  color: #fff;
+}
+
+.section .container .content h2 {
+  font-size: 20px;
+  font-weight: 700;
+  padding: 20px 0;
+}
+
+button {
+  transition: all 0.4s;
+  color: #000;
+  font-size: 20px;
+  font-weight: 500;
+  padding: 16px 24px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: rgba(219, 219, 219, 0.1);
+  color: white;
+}
+
+.section .container .content h1 {
+  font-size: 60px;
+}
+
+.content-image {
+  width: 30%;
+}
+
+.arrow-r,
+.arrow-l {
+  font-size: 3rem;
+  transition: transform 0.3s ease-in-out;
+  color: #fff;
+}
+
+.content-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.arrow-r:hover {
+  transform: translateX(20px);
+}
+
+.arrow-l:hover {
+  transform: translateX(-20px);
+}
+
+/* end content  */
+
+/* start clients  */
+
+.images-clients {
+  display: flex;
+  justify-content: space-between;
+}
+
+.clients {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px 24px;
+}
+
+.clients .content-clients p {
+  font-size: 25px;
+}
+
+.clients .content-clients h2 {
+  font-size: 45px;
+}
+
+.clients .images-clients .client h3 {
+  font-size: 25px;
+  padding: 10px;
+}
+
+/* end clients */
+
+/* start client-stylish  */
+.client-stylish {
+  margin-top: 30px;
+  height: 500px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative;
+  background-image: url(https://media.about.nike.com/img/71fbb222-326e-4bc3-8e4a-f0fbad0fc1fb/nike-inc-swoosh-jordan-converse-logos.jpg?m=eyJlZGl0cyI6eyJqcGVnIjp7InF1YWxpdHkiOjEwMH0sIndlYnAiOnsicXVhbGl0eSI6MTAwfSwicmVzaXplIjp7IndpZHRoIjozODQwfX19&s=cb6073b0c247458e394ac292f032d07152211f3c4c37158b3a4cda70537ebef0);
+}
+
+.client-stylish::before {
+  content: "";
+  background-color: rgba(44, 36, 35, 0.7);
+  position: absolute;
+  height: 69vh;
+  width: 100%;
+  top: 0;
+  left: 0;
+  z-index: 1;
+}
+
+.client-stylish .container {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  position: relative;
+  z-index: 2;
+  color: white;
+}
+
+.client-stylish .container img {
+  width: 50%;
+}
+
+.client-stylish .container .content-clients-details {
+  margin: auto;
+  height: 100%;
+  width: 40%;
+  padding: 16px 24px;
+}
+
+.content-client-stylish h6 {
+  font-size: 20px;
+}
+
+.content-client-stylish h2 {
+  font-size: 40px;
+}
+
+.second-content-client-stylish {
+  width: 70%;
+  display: flex;
+  gap: 25px;
+  justify-content: center;
+  align-items: center;
+  padding-top: 20px;
+}
+
+.second-content-client-stylish p {
+  font-size: 20px;
+  align-self: flex-start;
+}
+
+.btn-readMore {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 60%;
+  padding-top: 20px;
+  cursor: pointer;
+}
+
+.btn-readMore h2 {
+  font-size: 20px;
+  transition: all 0.3s;
+}
+
+.btn-readMore h2:hover {
+  color: rgba(219, 219, 219, 0.1);
+}
+
+/* end client-stylish  */
+/* start logos-clients  */
+.logos-clients .container {
+  padding: 16px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 90%;
+  margin: auto;
+}
+
+.logos-clients .container img {
+  width: 15%;
+  opacity: 30%;
+  transition: all 0.3s;
+}
+
+.logos-clients .container img:hover {
+  opacity: 100%;
+}
+
+/* end logos-clients  */
+/* start blog-2  */
+.blog-2 {
+  background-color: #eee;
+}
+
+.blog-2 .container {
+  display: flex;
+  padding: 16px 24px;
+}
+
+.t1 {
+  background-color: yellowgreen;
+}
+
+.t2 {
+  background-color: palevioletred;
+}
+
+.t3 {
+  background-color: blue;
+}
+
+.t4 {
+  background-color: red;
+}
+
+/* end blog-2  */
+/* start clients-copy  */
+
+.images-clients-copy {
+  display: flex;
+  justify-content: space-between;
+}
+
+.clients-copy {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px 24px;
+  background-color: #eee;
+  min-height: 100vh;
+}
+
+.content-clients p {
+  font-size: 25px;
+}
+
+.clients-copy .content-clients h2 {
+  font-size: 35px;
+}
+
+.clients-copy .images-clients-copy .client h3 {
+  font-size: 25px;
+}
+
+.clients-copy .images-clients-copy div .btn-readMore .arrow-r {
+  color: black;
+}
+
+.first-image-clients,
+.second-image-clients,
+.third-image-clients {
+  position: relative;
+}
+
+.images-clients-copy div img {
+  height: fit-content;
+  background-position: center;
+  background-size: cover;
+}
+
+.rotate-paragraph {
+  position: absolute;
+  font-size: 16px;
+  top: 50px;
+  left: 90%;
+  transform: rotate(90deg);
+  display: flex;
+  flex-wrap: wrap;
+  width: 117px;
+}
+
+/* end clients-copy  */
+
+/* start icons  */
+
+.icons {
+  width: 100%;
+  height: 500px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.icons .container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 90%;
+  height: 70%;
+}
+
+.icons-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+}
+
+.icons-cards-top {
+  display: flex;
+  flex-direction: column;
+  width: 25%;
+  justify-self: flex-start;
+}
+
+.icons-cards-bot {
+  display: flex;
+  flex-direction: column;
+  width: 25%;
+  align-self: flex-end;
+}
+
+.icons-cards-bot i {
+  font-size: 80px;
+  padding-bottom: 20px;
+}
+
+.icons-cards-top i {
+  font-size: 80px;
+  padding-bottom: 20px;
+}
+
+.icons-cards-top h2 {
+  font-size: 20px;
+  padding: 20px 0;
+}
+
+.icons-cards-top p {
+  font-size: 20px;
+}
+
+.icons-cards-bot h2 {
+  font-size: 20px;
+  padding: 20px 0;
+}
+
+.icons-cards-bot p {
+  font-size: 20px;
+}
+
+/* end icons  */
+/* start new-releases  */
+.new-releases {
+  min-height: 60vh;
+  width: 100%;
+  background-color: rebeccapurple;
+  display: flex;
+  align-items: center;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative;
+  background-image: url(https://media.about.nike.com/img/71fbb222-326e-4bc3-8e4a-f0fbad0fc1fb/nike-inc-swoosh-jordan-converse-logos.jpg?m=eyJlZGl0cyI6eyJqcGVnIjp7InF1YWxpdHkiOjEwMH0sIndlYnAiOnsicXVhbGl0eSI6MTAwfSwicmVzaXplIjp7IndpZHRoIjozODQwfX19&s=cb6073b0c247458e394ac292f032d07152211f3c4c37158b3a4cda70537ebef0);
+}
+
+.new-releases .image-new-releases img {
+  width: 100%;
+  padding: 20px;
+}
+
+.new-releases::before {
+  content: "";
+  background-color: rgba(44, 36, 35, 0.7);
+  position: absolute;
+  height: 76vh;
+  width: 100%;
+  top: 0;
+  left: 0;
+  z-index: 1;
+}
+
+.new-releases .container {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  position: relative;
+  z-index: 2;
+  color: white;
+  gap: 30px;
+}
+
+.content-new-releases h6 {
+  font-size: 20px;
+}
+
+.content-new-releases h2 {
+  font-size: 40px;
+}
+
+.second-content-new-releases {
+  width: 70%;
+  display: flex;
+  gap: 25px;
+  justify-content: center;
+  align-items: center;
+  padding-top: 20px;
+}
+
+.second-content-new-releases p {
+  font-size: 20px;
+  align-self: flex-start;
+}
+
+/* end new-releases  */
+
+/* start our-brands  */
+.our-brands {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.our-brands .container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 88%;
+  margin: auto;
+  gap: 20px;
+}
+
+.left-side-brands {
+  width: 60%;
+}
+
+.bar {
+  background-color: black;
+  height: 5px;
+  border-radius: 5px;
+  margin-bottom: 10px;
+}
+
+.left-side-brands h2 {
+  font-size: 30px;
+}
+
+.category {
+  margin-bottom: 20px;
+}
+
+.our-brands .container .right-side-brands img {
+  width: 100%;
+  height: fit-content;
+}
+
+.percentage {
+  color: black;
+  font-size: 16px;
+  margin-left: 10px;
+}
+
+.category-name {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+/* end our-brands  */
+
+/* start footer  */
+
+footer {
+  min-height: 70vh;
+  width: 100%;
+  background-color: #222;
+}
+
+footer .container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-direction: column;
+  width: 90%;
+  margin: auto;
+  gap: 20px;
+  padding: 16px 24px;
+}
+
+footer .container .logo-footer {
+  width: 100%;
+  display: flex;
+  align-items: center;
+}
+
+footer .container .logo-footer img {
+  width: 10%;
+  margin-right: 10px;
+}
+
+footer .container p {
+  font-size: 20px;
+  color: #bbb;
+}
+
+footer .container h2 {
+  font-size: 50px;
+  font-weight: 700;
+  padding-bottom: 10px;
+  color: #fff;
+}
+
+.last-section {
+  background-color: #000;
+  height: 15vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 20px;
+  color: white;
+}
+
+/* end footer  */
+
+/* start media query */
+@media screen and (max-width: 768px) {
+  header {
+    height: auto;
+    background-color: rgba(0, 0, 0, 0.8);
+    position: relative;
+
+  }
+
+  header .container {
+    flex-direction: column;
+    height: auto;
+    padding: 20px 10px;
+  }
+
+  .logo::after {
+    /* علامه الهامبرجر من البحث مش شات جي بتي 😅 */
+    content: "\f0c9";
+    font-family: "Font Awesome 6 Free";
+    font-weight: 900;
+    font-size: 30px;
+    color: white;
+    display: block;
+    margin: 10px auto 0 auto;
+    cursor: pointer;
+  }
+
+  .nav-links {
+    width: 100%;
+    flex-direction: column;
+    height: auto;
+    padding: 0;
+    margin-top: 10px;
+    display: none;
+  }
+
+  /* Show nav links when hovering the header */
+  header:hover .nav-links {
+    display: flex;
+  }
+
+  .nav-links .nav-link {
+    width: 100%;
+    height: 50px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  }
+  header .container .nav-links .one::before,
+  header .container .nav-links .two::before,
+  header .container .nav-links .three::before,
+  header .container .nav-links .four::before {
+    display: none;
+  }
+
+  /* Section (Hero) */
+  .section .container {
+    flex-direction: column;
+    text-align: center;
+    padding-top: 20px;
+  }
+
+  .section .container .content p,
+  .section .container .content h1,
+  .section .container .content h2 {
+    text-align: center;
+  }
+
+  /*  for mobile */
+  .section .container .content h1 {
+    font-size: 40px;
+  }
+
+  .section .container .content {
+    width: 100%;
+  }
+  .arrow-l,
+  .arrow-r {
+    display: none;
+  }
+
+  .section > .container > .arrow-l,
+  .content-image > .arrow-r {
+    display: none;
+  }
+
+  .content-image {
+    width: 100%;
+    margin-top: 20px;
+    justify-content: center;
+  }
+
+  .content-image img {
+    width: 80%;
+    height: auto;
+  }
+
+  /* Clients */
+  .images-clients {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .clients {
+    padding: 40px 20px;
+  }
+
+  /* Client Stylish  */
+  .client-stylish {
+    height: auto;
+    background-size: cover;
+    background-position: center;
+  }
+
+  .client-stylish::before {
+    height: 100%;
+  }
+
+  .client-stylish .container {
+    flex-direction: column;
+    padding: 40px 20px;
+  }
+
+  .client-stylish .container img {
+    width: 100%;
+    margin-top: 20px;
+  }
+
+  .client-stylish .container .content-clients-details {
+    width: 100%;
+    text-align: center;
+  }
+
+  .second-content-client-stylish {
+    width: 100%;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .second-content-client-stylish p {
+    align-self: center;
+    text-align: center;
+  }
+
+  .btn-readMore {
+    width: 100%;
+    margin: 0 auto;
+    justify-content: center;
+  }
+  .btn-readMore .arrow-r {
+    display: block;
+    margin-left: 10px;
+  }
+
+  /* Logos */
+  .logos-clients .container {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .logos-clients .container img {
+    width: 40%;
+    opacity: 1;
+  }
+
+  /* Clients Copy */
+  .images-clients-copy {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .rotate-paragraph {
+    display: none;
+  }
+
+  /* Icons */
+  .icons {
+    height: auto;
+    padding: 50px 0;
+  }
+
+  .icons .container {
+    height: auto;
+  }
+
+  .icons .container .icons-content {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .icons-cards-top,
+  .icons-cards-bot {
+    width: 100%;
+    justify-self: center;
+    align-self: center;
+    text-align: center;
+    margin-bottom: 0;
+  }
+
+  /* New Releases */
+  .new-releases .container {
+    flex-direction: column-reverse;
+    flex-direction: column;
+    padding: 40px 20px;
+  }
+
+  .new-releases::before {
+    height: 100%;
+  }
+
+  .section-new-releases {
+    padding: 20px 0;
+    text-align: center;
+    width: 100%;
+  }
+
+  .second-content-new-releases {
+    width: 100%;
+    justify-content: center;
+    flex-direction: column;
+  }
+
+  .second-content-new-releases p {
+    align-self: center;
+  }
+
+  /* Our Brands */
+  .our-brands {
+    height: auto;
+    padding: 50px 0;
+  }
+
+  .our-brands .container {
+    flex-direction: column;
+  }
+
+  .left-side-brands {
+    width: 100%;
+  }
+
+  /* Footer */
+  footer .container {
+    align-items: center;
+    text-align: center;
+  }
+
+  footer .container .logo-footer {
+    justify-content: center;
+  }
+
+  footer .container h2 {
+    font-size: 30px;
+  }
+}
+
+/* end media query */
